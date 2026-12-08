@@ -10,7 +10,7 @@ import { NAV_ICONS } from './icons';
 export default function CategoryGrid() {
   const { categories } = useSite();
   return (
-    <section id="categories" className="mx-auto max-w-[1200px] px-4 py-10" aria-labelledby="cat-title">
+    <section id="categories" className="mx-auto max-w-[1200px] scroll-mt-[148px] px-4 py-10 sm:scroll-mt-[156px]" aria-labelledby="cat-title">
       <h2 id="cat-title" className="mb-1 text-center text-[clamp(24px,4vw,36px)]">
         எங்கள் சேவைகள் <span className="text-[0.55em] font-normal text-ink-500">/ Our Services</span>
       </h2>

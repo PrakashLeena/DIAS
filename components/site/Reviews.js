@@ -181,7 +181,7 @@ export default function ReviewsSection({ google: initialGoogle, standalone = fal
   const Heading = standalone ? 'h1' : 'h2';
 
   return (
-    <section id="reviews" className="bg-ivory-100 py-14" aria-labelledby="reviews-title">
+    <section id="reviews" className="scroll-mt-[148px] bg-ivory-100 py-14 sm:scroll-mt-[156px]" aria-labelledby="reviews-title">
       <div className="mx-auto max-w-[1200px] px-4">
         {standalone && (
           <Link href="/" className="mb-4 inline-flex items-center gap-1 text-sm font-semibold text-maroon-600">

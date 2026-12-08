@@ -23,7 +23,11 @@ export default function HomeHero() {
   }, []);
 
   return (
-    <section id="stages" aria-label="Home" className="relative flex items-center justify-center overflow-hidden bg-ink-900" style={{ height: '100vh', minHeight: 600 }}>
+    <section
+      id="stages"
+      aria-label="Home"
+      className="relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-ink-900 pb-[calc(var(--action-bar-h)+1.5rem)] pt-36 sm:pb-16 sm:pt-28"
+    >
       {SLIDES.map((src, i) => (
         <Image
           key={src}
@@ -41,7 +45,7 @@ export default function HomeHero() {
       ))}
       <div aria-hidden className="absolute inset-0" style={{ background: 'radial-gradient(ellipse 80% 70% at 50% 50%, rgba(20,8,10,.62), rgba(20,8,10,.35) 70%), linear-gradient(0deg, rgba(20,8,10,.6), transparent 35%)' }} />
 
-      <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center px-5 pt-28 text-center" style={{ color: 'var(--text-on-dark)' }}>
+      <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center px-4 text-center sm:px-5" style={{ color: 'var(--text-on-dark)' }}>
         <p className="sd-hero-deco sd-hero-eyebrow mb-3.5 text-[12px] font-medium uppercase tracking-[.22em]" style={{ color: 'var(--gold-300)' }}>
           {hero.eyebrow}
         </p>
@@ -53,11 +57,11 @@ export default function HomeHero() {
             <span className="block text-[0.85em] font-normal opacity-90">{BRAND.en} — Panthal &amp; decoration, Mannar District</span>
           </span>
         </h1>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <button type="button" className="btn btn-gold" onClick={() => go('categories')}>
+        <div className="mt-7 flex w-full max-w-md flex-wrap justify-center gap-2.5 sm:mt-8 sm:max-w-none sm:gap-3">
+          <button type="button" className="btn btn-gold touch-manipulation" onClick={() => go('categories')}>
             சேவைகளைப் பார்க்க <ArrowRight className="h-4 w-4" aria-hidden />
           </button>
-          <button type="button" className="btn btn-glass" onClick={() => go('reviews')}>
+          <button type="button" className="btn btn-glass touch-manipulation" onClick={() => go('reviews')}>
             மதிப்புரைகள்
           </button>
         </div>
@@ -67,7 +71,7 @@ export default function HomeHero() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="View our photos on Instagram (@watsondecorations)"
-          className="group mt-5 inline-flex max-w-full items-center gap-3 rounded-full border border-[rgba(242,210,122,0.45)] bg-[rgba(30,17,20,0.52)] px-4 py-2 text-left text-[#FFF8EC] shadow-glass backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[rgba(242,210,122,0.85)] hover:bg-[rgba(30,17,20,0.72)] hover:shadow-[0_0_24px_rgba(242,190,80,0.28)] active:scale-[0.97] sm:px-5 sm:py-2.5"
+          className="group mt-4 inline-flex max-w-full touch-manipulation items-center gap-3 rounded-2xl border border-[rgba(242,210,122,0.45)] bg-[rgba(30,17,20,0.58)] px-4 py-2.5 text-left text-[#FFF8EC] shadow-glass backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[rgba(242,210,122,0.85)] hover:bg-[rgba(30,17,20,0.75)] hover:shadow-[0_0_24px_rgba(242,190,80,0.28)] active:scale-[0.97] sm:mt-5 sm:rounded-full sm:px-5"
         >
           <span
             className="grid h-8 w-8 shrink-0 place-items-center rounded-full text-white shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6"
@@ -76,11 +80,11 @@ export default function HomeHero() {
           >
             <InstagramIcon className="h-4 w-4" />
           </span>
-          <span className="min-w-0 leading-tight">
-            <span className="block truncate text-[13px] font-medium tracking-wide text-[#FFF8EC] sm:text-[14px]">
+          <span className="min-w-0 leading-snug">
+            <span className="block text-[13px] font-medium tracking-wide text-[#FFF8EC] sm:text-[14px]">
               புகைப்படங்களைப் பார்க்க · View Photos on Instagram
             </span>
-            <span className="block truncate text-[11.5px] font-normal tracking-wide text-gold-300/90">
+            <span className="block text-[11.5px] font-normal tracking-wide text-gold-300/90">
               @watsondecorations
             </span>
           </span>
@@ -88,7 +92,7 @@ export default function HomeHero() {
         </a>
       </div>
 
-      <div className="absolute inset-x-0 bottom-6 z-10 flex justify-center gap-2" aria-hidden>
+      <div className="pointer-events-none absolute inset-x-0 bottom-[calc(var(--action-bar-h)+0.65rem)] z-10 flex justify-center gap-2 sm:bottom-6" aria-hidden>
         {SLIDES.map((_, i) => (
           <span key={i} className="h-1.5 rounded-full transition-all duration-500" style={{ width: slide === i ? 28 : 8, background: slide === i ? 'var(--gold-300)' : 'rgba(255,248,236,.4)' }} />
         ))}

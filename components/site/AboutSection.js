@@ -11,7 +11,7 @@ export default function AboutSection() {
     'நுழைவாயில் அலங்காரம், புகை இயந்திரம், வாகன வாடகை (entrance décor, smoke machine, vehicle hire)',
   ];
   return (
-    <section id="about" className="mx-auto max-w-[1000px] px-4 py-12" aria-labelledby="about-title">
+    <section id="about" className="mx-auto max-w-[1000px] scroll-mt-[148px] px-4 py-12 sm:scroll-mt-[156px]" aria-labelledby="about-title">
       <h2 id="about-title" className="text-center text-[clamp(22px,3.6vw,32px)]">
         மன்னார் மாவட்டம் முழுவதும் உங்கள் நம்பிக்கையான பந்தல் சேவை
         <span className="mt-1 block text-[0.55em] font-normal text-ink-500">Trusted panthal &amp; event decoration service across Mannar District</span>
