@@ -3,8 +3,10 @@
 // Home hero: the original photo slider, with the headline centred.
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { homeUi } from '@/lib/i18n/home-ui';
+import { INSTAGRAM_URL } from '@/lib/contact';
+import { InstagramIcon } from './icons';
 import { BRAND } from '@/lib/seo';
 
 const SLIDES = [1, 2, 3, 4].map((n) => `/images/image-slider/slide-0${n}.webp`);
@@ -59,6 +61,31 @@ export default function HomeHero() {
             மதிப்புரைகள்
           </button>
         </div>
+
+        <a
+          href={INSTAGRAM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View our photos on Instagram (@watsondecorations)"
+          className="group mt-5 inline-flex max-w-full items-center gap-3 rounded-full border border-[rgba(242,210,122,0.45)] bg-[rgba(30,17,20,0.52)] px-4 py-2 text-left text-[#FFF8EC] shadow-glass backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[rgba(242,210,122,0.85)] hover:bg-[rgba(30,17,20,0.72)] hover:shadow-[0_0_24px_rgba(242,190,80,0.28)] active:scale-[0.97] sm:px-5 sm:py-2.5"
+        >
+          <span
+            className="grid h-8 w-8 shrink-0 place-items-center rounded-full text-white shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6"
+            style={{ background: 'linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)' }}
+            aria-hidden="true"
+          >
+            <InstagramIcon className="h-4 w-4" />
+          </span>
+          <span className="min-w-0 leading-tight">
+            <span className="block truncate text-[13px] font-medium tracking-wide text-[#FFF8EC] sm:text-[14px]">
+              புகைப்படங்களைப் பார்க்க · View Photos on Instagram
+            </span>
+            <span className="block truncate text-[11.5px] font-normal tracking-wide text-gold-300/90">
+              @watsondecorations
+            </span>
+          </span>
+          <ArrowUpRight className="h-4 w-4 shrink-0 text-gold-300 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+        </a>
       </div>
 
       <div className="absolute inset-x-0 bottom-6 z-10 flex justify-center gap-2" aria-hidden>

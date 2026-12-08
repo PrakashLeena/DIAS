@@ -1,9 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
 import { useSite } from './SiteProvider';
 import { CallButtons, WhatsAppButton } from './Contact';
 import { WriteGoogleReviewLink } from './Reviews';
+import { InstagramIcon } from './icons';
+import { INSTAGRAM_URL } from '@/lib/contact';
 
 export default function Footer() {
   const { site } = useSite();
@@ -23,7 +26,20 @@ export default function Footer() {
             </span>
           </WhatsAppButton>
         </div>
-        <WriteGoogleReviewLink className="btn btn-glass min-h-[50px] w-full max-w-xs" />
+        <div className="flex w-full max-w-xs flex-col items-center gap-2.5">
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View our photos on Instagram (@watsondecorations)"
+            className="btn btn-glass group min-h-[50px] w-full justify-center transition-all duration-300 hover:-translate-y-0.5 hover:border-[rgba(242,210,122,0.65)]"
+          >
+            <InstagramIcon className="h-5 w-5 text-gold-300 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6" />
+            <span>View Photos on Instagram</span>
+            <ArrowUpRight className="h-4 w-4 text-gold-300 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+          </a>
+          <WriteGoogleReviewLink className="btn btn-glass min-h-[50px] w-full" />
+        </div>
         <Link href="/rating" className="text-[13.5px] font-medium text-gold-300 underline">
           மதிப்புரைகள் / Customer reviews
         </Link>
